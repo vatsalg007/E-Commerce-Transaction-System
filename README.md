@@ -6,6 +6,8 @@ A backend-only REST API for an online store, built to get money and stock **exac
 
 **API docs:** every endpoint can be tried in the browser at `/docs` (Swagger UI). The raw OpenAPI spec is at `/openapi.json`.
 
+**Demo video:** [4-minute walkthrough of the API running on Render](docs/demo.mp4): register, log in, top up, check out, then a retried checkout that is replayed instead of charged twice.
+
 > The live demo ran on Render's free tier, whose database expires after 30 days, so the link is not kept up. Run it locally (below) or deploy your own with the included `render.yaml`.
 
 ## What it does
